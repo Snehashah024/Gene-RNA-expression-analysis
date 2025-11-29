@@ -14,7 +14,7 @@ data.final %>%
   ggplot(.,aes (x = samples,y = FPKM,fill = tissue ))+
   geom_col()
 
-# density plot 
+# density plot graph
 data.final%>%
   filter(Gene == "BRCA1")%>%
   ggplot(., aes(x= FPKM, fill= tissue ))+
@@ -40,3 +40,5 @@ data.final%>%
    scale_fill_gradient(low='white',high='red')
  dev.off()
 
+
+ 
